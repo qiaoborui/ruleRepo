@@ -1,0 +1,5 @@
+#!name=Huya Rule
+#!desc=Used for huya internal network
+
+[Rule]
+OR,((AND,((OR,((IP-CIDR,172.16.0.0/12,no-resolve), (IP-CIDR,10.0.0.0/8,no-resolve))), (SUBNET,SSID: Huya-OFFICE))), (DOMAIN-SUFFIX,huya.com), (DOMAIN-SUFFIX,huya.info)),DIRECT
